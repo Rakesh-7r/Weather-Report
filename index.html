@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #74ebd5 0%, #9face6 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin: 0;
+        }
+
+        .container {
+            background: #ffffffee;
+            padding: 30px;
+            border-radius: 16px;
+            box-shadow: 0 6px 18px rgba(0,0,0,0.2);
+            text-align: center;
+            width: 350px;
+            animation: fadeIn 0.8s ease;
+        }
+
+        label {
+            font-size: 20px;
+            font-weight: bold;
+            margin-bottom: 12px;
+            display: block;
+            color: #2d3436;
+        }
+
+        input[type="text"] {
+            width: 80%;
+            padding: 10px;
+            border: 2px solid #0984e3;
+            border-radius: 10px;
+            font-size: 16px;
+            margin-bottom: 15px;
+            outline: none;
+            transition: 0.3s ease;
+        }
+
+        input[type="text"]:focus {
+            border-color: #6c5ce7;
+            box-shadow: 0 0 8px rgba(108, 92, 231, 0.4);
+        }
+
+        button {
+            padding: 10px 20px;
+            border: none;
+            background: #0984e3;
+            color: white;
+            font-size: 16px;
+            font-weight: 500;
+            border-radius: 10px;
+            cursor: pointer;
+            transition: background 0.3s ease, transform 0.2s ease;
+        }
+
+        button:hover {
+            background: #6c5ce7;
+            transform: scale(1.05);
+        }
+
+        #main {
+            margin-top: 20px;
+            font-size: 16px;
+            color: #2d3436;
+            line-height: 1.6;
+        }
+
+        #main h3 {
+            margin-bottom: 10px;
+            color: #0984e3;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <label for="city">GET WEATHER</label>
+        <input type="text" name="city" id="city" placeholder="Enter city name">
+        <br>
+        <button onclick="getweather()">GET DATA</button>
+        <div id="main"></div>
+    </div>
+
+    <script src="./i1.js"></script>
+</body>
+</html>
